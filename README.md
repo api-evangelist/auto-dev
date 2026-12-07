@@ -72,13 +72,19 @@ Auto.dev provides automotive data APIs for developers and AI agents, including g
 
 Everything profiled for Auto.dev is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/auto-dev/](https://apis.io/providers/auto-dev/)** — or go straight to one of the APIs or properties below.
 
-### APIs (5)
+### APIs (11)
 
 - [Auto.dev Dealers API](https://apis.io/apis/auto-dev/auto-dev-dealers-api/) — The Dealers API from Auto.dev — 1 operation(s) for dealers.
 - [Auto.dev Listings API](https://apis.io/apis/auto-dev/auto-dev-listings-api/) — The Listings API from Auto.dev — 2 operation(s) for listings.
 - [Auto.dev Market Value API](https://apis.io/apis/auto-dev/auto-dev-market-value-api/) — The Market Value API from Auto.dev — 1 operation(s) for market value.
 - [Auto.dev Recalls API](https://apis.io/apis/auto-dev/auto-dev-recalls-api/) — The Recalls API from Auto.dev — 1 operation(s) for recalls.
 - [Auto.dev VIN Decoding API](https://apis.io/apis/auto-dev/auto-dev-vin-decoding-api/) — The VIN Decoding API from Auto.dev — 2 operation(s) for vin decoding.
+- [Auto.dev Financial Calculations API](https://apis.io/apis/auto-dev/auto-dev-financial-calculations-api/) — Calculate vehicle-related costs including payments, interest rates, taxes, fees, and total cost of ownership
+- [Auto.dev Pricing & Incentives API](https://apis.io/apis/auto-dev/auto-dev-pricing-incentives-api/) — A vehicle's current market values, and the manufacturer incentives offered on new vehicles
+- [Auto.dev Safety & Recalls API](https://apis.io/apis/auto-dev/auto-dev-safety-recalls-api/) — Access vehicle safety information including recall history and active recall alerts
+- [Auto.dev Vehicle Information API](https://apis.io/apis/auto-dev/auto-dev-vehicle-information-api/) — Retrieve comprehensive vehicle data including VIN decoding, specifications, photos, and OEM build information
+- [Auto.dev Vehicle Listings API](https://apis.io/apis/auto-dev/auto-dev-vehicle-listings-api/) — Search and retrieve vehicle listings from dealers across the United States
+- [Auto.dev Vehicle Lookup API](https://apis.io/apis/auto-dev/auto-dev-vehicle-lookup-api/) — Convert license plates to VIN numbers and perform reverse vehicle lookups
 
 ### Published properties
 
@@ -94,7 +100,23 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Auto Dev Agentic Access](https://apis.io/agentic-access/auto-dev/auto-dev-agentic-access/)
+- [Auto.dev Agentic Access](https://apis.io/agentic-access/auto-dev/auto-dev-agentic-access/)
+
+#### JSON Schema (5)
+
+The data models the API reads and writes.
+
+- [Listing](https://apis.io/schemas/auto-dev/auto-dev-listing/)
+- [ListingsResponse](https://apis.io/schemas/auto-dev/auto-dev-listings-response/)
+- [OpenRecallsResponse](https://apis.io/schemas/auto-dev/auto-dev-open-recalls-response/)
+- [SpecsResponse](https://apis.io/schemas/auto-dev/auto-dev-specs-response/)
+- [VinDecodeResponse](https://apis.io/schemas/auto-dev/auto-dev-vin-decode-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Auto Dev Context](https://apis.io/jsonld/auto-dev/auto-dev-context/)
 
 #### Collections (6)
 
@@ -107,30 +129,37 @@ Postman and Open Collection request collections.
 - [Auto.dev Dealers Recalls API](https://apis.io/collections/auto-dev/open-auto-dev-recalls-api/)
 - [Auto.dev Dealers VIN Decoding API](https://apis.io/collections/auto-dev/open-auto-dev-vin-decoding-api/)
 
-#### Security (2)
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Auto.dev API Rules](https://apis.io/rules/auto-dev/auto-dev-rules/)
+
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Auto Dev Authentication](https://apis.io/security/auto-dev/auto-dev-authentication/)
-- [Auto Dev Domain Security](https://apis.io/security/auto-dev/auto-dev-domain-security/)
+- [Auto.dev Authentication](https://apis.io/security/auto-dev/auto-dev-authentication/)
+- [Auto.dev Domain Security](https://apis.io/security/auto-dev/auto-dev-domain-security/)
+- [Auto.dev Vulnerability Disclosure](https://apis.io/security/auto-dev/auto-dev-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Auto Dev Plans Pricing](https://apis.io/plans/auto-dev/auto-dev-plans-pricing/)
+- [Auto.dev Plans Pricing](https://apis.io/plans/auto-dev/auto-dev-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Auto Dev Rate Limits](https://apis.io/rate-limits/auto-dev/auto-dev-rate-limits/)
+- [Auto.dev Rate Limits](https://apis.io/rate-limits/auto-dev/auto-dev-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Auto Dev Finops](https://apis.io/finops/auto-dev/auto-dev-finops/)
+- [Auto.dev Finops](https://apis.io/finops/auto-dev/auto-dev-finops/)
 
 ## Where to find this API
 
@@ -138,7 +167,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.auto.dev)
 - [Documentation](https://docs.auto.dev)
+- [Getting started](https://docs.auto.dev/v2/getting-started)
+- [API reference](https://docs.auto.dev/llms.txt)
+- [Pricing](https://www.auto.dev/pricing)
+- [Support](https://support.auto.dev/)
 - [Blog](https://www.auto.dev/blog/rss.xml)
+- [Terms of service](https://www.auto.dev/terms)
+- [Privacy policy](https://www.auto.dev/privacy)
 - [GitHub](https://github.com/drivly)
 
 ## API Evangelist rating
