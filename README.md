@@ -72,19 +72,15 @@ Auto.dev provides automotive data APIs for developers and AI agents, including g
 
 Everything profiled for Auto.dev is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/auto-dev/](https://apis.io/providers/auto-dev/)** — or go straight to one of the APIs or properties below.
 
-### APIs (11)
+### APIs (7)
 
-- [Auto.dev Dealers API](https://apis.io/apis/auto-dev/auto-dev-dealers-api/) — The Dealers API from Auto.dev — 1 operation(s) for dealers.
-- [Auto.dev Listings API](https://apis.io/apis/auto-dev/auto-dev-listings-api/) — The Listings API from Auto.dev — 2 operation(s) for listings.
-- [Auto.dev Market Value API](https://apis.io/apis/auto-dev/auto-dev-market-value-api/) — The Market Value API from Auto.dev — 1 operation(s) for market value.
-- [Auto.dev Recalls API](https://apis.io/apis/auto-dev/auto-dev-recalls-api/) — The Recalls API from Auto.dev — 1 operation(s) for recalls.
-- [Auto.dev VIN Decoding API](https://apis.io/apis/auto-dev/auto-dev-vin-decoding-api/) — The VIN Decoding API from Auto.dev — 2 operation(s) for vin decoding.
 - [Auto.dev Financial Calculations API](https://apis.io/apis/auto-dev/auto-dev-financial-calculations-api/) — Calculate vehicle-related costs including payments, interest rates, taxes, fees, and total cost of ownership
 - [Auto.dev Pricing & Incentives API](https://apis.io/apis/auto-dev/auto-dev-pricing-incentives-api/) — A vehicle's current market values, and the manufacturer incentives offered on new vehicles
 - [Auto.dev Safety & Recalls API](https://apis.io/apis/auto-dev/auto-dev-safety-recalls-api/) — Access vehicle safety information including recall history and active recall alerts
 - [Auto.dev Vehicle Information API](https://apis.io/apis/auto-dev/auto-dev-vehicle-information-api/) — Retrieve comprehensive vehicle data including VIN decoding, specifications, photos, and OEM build information
 - [Auto.dev Vehicle Listings API](https://apis.io/apis/auto-dev/auto-dev-vehicle-listings-api/) — Search and retrieve vehicle listings from dealers across the United States
 - [Auto.dev Vehicle Lookup API](https://apis.io/apis/auto-dev/auto-dev-vehicle-lookup-api/) — Convert license plates to VIN numbers and perform reverse vehicle lookups
+- [Auto.dev Dealers API](https://apis.io/apis/auto-dev/auto-dev-dealers-api/) — Find dealers, and read their contact details and inventory statistics
 
 ### Published properties
 
@@ -102,14 +98,29 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Auto.dev Agentic Access](https://apis.io/agentic-access/auto-dev/auto-dev-agentic-access/)
 
-#### JSON Schema (5)
+#### JSON Schema (20)
 
 The data models the API reads and writes.
 
+- [IncentivesResponse](https://apis.io/schemas/auto-dev/auto-dev-incentives-response/)
+- [InterestRatesResponse](https://apis.io/schemas/auto-dev/auto-dev-interest-rates-response/)
 - [Listing](https://apis.io/schemas/auto-dev/auto-dev-listing/)
 - [ListingsResponse](https://apis.io/schemas/auto-dev/auto-dev-listings-response/)
+- [OemBuildDataResponse](https://apis.io/schemas/auto-dev/auto-dev-oem-build-data-response/)
+- [OemBuildPartialResponse](https://apis.io/schemas/auto-dev/auto-dev-oem-build-partial-response/)
 - [OpenRecallsResponse](https://apis.io/schemas/auto-dev/auto-dev-open-recalls-response/)
+- [PlateToVinResponse](https://apis.io/schemas/auto-dev/auto-dev-plate-to-vin-response/)
+- [PriceResponse](https://apis.io/schemas/auto-dev/auto-dev-price-response/)
+- [SingleListingResponse](https://apis.io/schemas/auto-dev/auto-dev-single-listing-response/)
 - [SpecsResponse](https://apis.io/schemas/auto-dev/auto-dev-specs-response/)
+- [TaxesFeesResponse](https://apis.io/schemas/auto-dev/auto-dev-taxes-fees-response/)
+- [TotalCostOwnershipResponse](https://apis.io/schemas/auto-dev/auto-dev-total-cost-ownership-response/)
+- [VehiclePaymentsResponse](https://apis.io/schemas/auto-dev/auto-dev-vehicle-payments-response/)
+- [VehicleRecallsPartialResponse](https://apis.io/schemas/auto-dev/auto-dev-vehicle-recalls-partial-response/)
+- [VehicleRecallsResponse](https://apis.io/schemas/auto-dev/auto-dev-vehicle-recalls-response/)
+- [VehicleSpecsPartialResponse](https://apis.io/schemas/auto-dev/auto-dev-vehicle-specs-partial-response/)
+- [VehicleSpecsResponse](https://apis.io/schemas/auto-dev/auto-dev-vehicle-specs-response/)
+- [VinDecodePartialResponse](https://apis.io/schemas/auto-dev/auto-dev-vin-decode-partial-response/)
 - [VinDecodeResponse](https://apis.io/schemas/auto-dev/auto-dev-vin-decode-response/)
 
 #### JSON-LD (1)
@@ -178,18 +189,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 27.4** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 29.8** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 68.3 |
-| Contract quality | 47.6 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Discoverability | 75.0 |
+| Contract quality | 51.9 |
+| Contract governance | 13.6 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 31.0 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 52.6** — agent-ready (gated down from agent-native)
+**Agent readiness 58.2** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -199,7 +210,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | verified |
 | Auth Clarity | served (partial credit) |
 | Idempotency | na |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -214,8 +225,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | served (partial credit) |
 
-**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/auto-dev/](https://apis.io/providers/auto-dev/).
 
